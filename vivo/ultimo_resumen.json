@@ -1,18 +1,18 @@
 {
-  "ahora": "2026-12-03T01:07:50Z",
+  "ahora": "2026-12-04T01:04:35Z",
   "ciclos": [
     {
       "par": "BTC/EUR",
-      "fecha": "2026-12-02T00:00:00Z",
+      "fecha": "2026-12-03T00:00:00Z",
       "completado": true
     },
     {
       "par": "ETH/EUR",
-      "fecha": "2026-12-02T00:00:00Z",
+      "fecha": "2026-12-03T00:00:00Z",
       "completado": true
     }
   ],
-  "hash_dia": "f4c06f27168bc2e408b1f29e841ab2ca998bd14d45d54dcd820a0826d3502efe",
-  "salidas": "vivo/diario/2026-12-02",
-  "dia": 60
+  "hash_dia": "ca3d90c78e188d8a99d360d4fa732011bbd8caf24022bc14d3b21dc69901266d",
+  "salidas": "vivo/diario/2026-12-03",
+  "dia": 61
 }
