@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-12-04T00:00:00Z",
+  "fecha_apertura": "2026-12-05T00:00:00Z",
+  "dia": 62,
+  "carteras": {
+    "V8": {
+      "equity": 8625.965491118368,
+      "resultado_dia": 0.0,
+      "resultado_dia_pct": 0.0,
+      "acumulado_pct": -0.1374034508881632,
+      "caida_actual": 0.1374034508881632,
+      "caida_maxima": 0.1374034508881632,
+      "exposicion": 0.0,
+      "posiciones": {},
+      "ordenes_hoy": [],
+      "ordenes_total": 6,
+      "salidas_total": 2,
+      "comisiones": 148.92931582112618,
+      "slippage": 18.614957987404807
+    },
+    "FIJO30": {
+      "equity": 8595.0046510873,
+      "resultado_dia": -253.9784162015494,
+      "resultado_dia_pct": -0.028701424137696274,
+      "acumulado_pct": -0.14049953489126998,
+      "caida_actual": 0.14049953489126998,
+      "caida_maxima": 0.14049953489126998,
+      "exposicion": 0.30029881929100355,
+      "posiciones": {
+        "BTC/EUR": {
+          "unidades": 0.03070307,
+          "valor": 1292.295286607
+        },
+        "ETH/EUR": {
+          "unidades": 0.98608562,
+          "valor": 1288.7744619152
+        }
+      },
+      "ordenes_hoy": [
+        {
+          "cartera": "FIJO30",
+          "comision": 3.7728263944731357,
+          "efectivo_despues": 3011.1124390886134,
+          "exposicion_antes": 0.19062895044788047,
+          "exposicion_objetivo": 0.3,
+          "fecha": "2026-12-05T00:00:00Z",
+          "fecha_decision": "2026-12-04T00:00:00Z",
+          "funding": 0.0,
+          "lado": "compra",
+          "motivo": "reajuste",
+          "par": "BTC/EUR",
+          "precio_efectivo": 42132.19009999999,
+          "precio_referencia": 42090.1,
+          "slippage": 0.4711321671419327,
+          "unidades": 0.01119342,
+          "unidades_despues": 0.03070307
+        },
+        {
+          "cartera": "FIJO30",
+          "comision": 3.838615497177261,
+          "efectivo_despues": 3002.8224634764856,
+          "exposicion_antes": 0.1884178093305505,
+          "exposicion_objetivo": 0.3,
+          "fecha": "2026-12-05T00:00:00Z",
+          "fecha_decision": "2026-12-04T00:00:00Z",
+          "funding": 0.0,
+          "lado": "compra",
+          "motivo": "reajuste",
+          "par": "ETH/EUR",
+          "precio_efectivo": 1308.26696,
+          "precio_referencia": 1306.96,
+          "slippage": 0.4793475895575597,
+          "unidades": 0.36676531,
+          "unidades_despues": 0.98608562
+        }
+      ],
+      "ordenes_total": 4,
+      "salidas_total": 0,
+      "comisiones": 31.63543728122938,
+      "slippage": 3.950479180972349
+    },
+    "BH100": {
+      "equity": 5386.776936274176,
+      "resultado_dia": -810.7518961681872,
+      "resultado_dia_pct": -0.13081857593370494,
+      "acumulado_pct": -0.4613223063725824,
+      "caida_actual": 0.4613223063725824,
+      "caida_maxima": 0.4613223063725824,
+      "exposicion": 1.0,
+      "posiciones": {},
+      "ordenes_hoy": [],
+      "ordenes_total": 0,
+      "salidas_total": 0,
+      "comisiones": 0.0,
+      "slippage": 0.0
+    }
+  },
+  "regimen": {
+    "BTC/EUR": {
+      "fuerza": "fuerte",
+      "tendencia": "bajista",
+      "volatilidad": "alta"
+    },
+    "ETH/EUR": {
+      "fuerza": "fuerte",
+      "tendencia": "bajista",
+      "volatilidad": "alta"
+    }
+  },
+  "motivo": {
+    "BTC/EUR": "0 de 3 sistemas en tendencia (20/10 no, 55/20 no, 100/50 no); volatilidad de 30 días 71 %, escala 0,56; exposición objetivo 0 %",
+    "ETH/EUR": "0 de 3 sistemas en tendencia (20/10 no, 55/20 no, 100/50 no); volatilidad de 30 días 71 %, escala 0,56; exposición objetivo 0 %"
+  },
+  "velas_perdidas": 0,
+  "avisos": [],
+  "parada": false,
+  "hash_dia": "6a6dd0fce6e9eec08bf023e75671f5519a077fb47d9cabbe7ebc55e978b372ee",
+  "lineas_registro": 993,
+  "aviso": "Dinero ficticio, no es asesoramiento financiero, resultados pasados no garantizan nada."
+}
