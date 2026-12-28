@@ -1,0 +1,83 @@
+{
+  "fecha": "2026-12-27T00:00:00Z",
+  "fecha_apertura": "2026-12-28T00:00:00Z",
+  "dia": 85,
+  "carteras": {
+    "V8": {
+      "equity": 8625.965491118368,
+      "resultado_dia": 0.0,
+      "resultado_dia_pct": 0.0,
+      "acumulado_pct": -0.1374034508881632,
+      "caida_actual": 0.1374034508881632,
+      "caida_maxima": 0.1374034508881632,
+      "exposicion": 0.0,
+      "posiciones": {},
+      "ordenes_hoy": [],
+      "ordenes_total": 6,
+      "salidas_total": 2,
+      "comisiones": 148.92931582112618,
+      "slippage": 18.614957987404807
+    },
+    "FIJO30": {
+      "equity": 8882.4637168189,
+      "resultado_dia": -0.6469146785984776,
+      "resultado_dia_pct": -7.282524167884219e-05,
+      "acumulado_pct": -0.11175362831810998,
+      "caida_actual": 0.11175362831810998,
+      "caida_maxima": 0.15473836929271023,
+      "exposicion": 0.32294292503804495,
+      "posiciones": {
+        "BTC/EUR": {
+          "unidades": 0.03070307,
+          "valor": 1413.5693428
+        },
+        "ETH/EUR": {
+          "unidades": 0.98608562,
+          "valor": 1454.9594714538
+        }
+      },
+      "ordenes_hoy": [],
+      "ordenes_total": 4,
+      "salidas_total": 0,
+      "comisiones": 31.63543728122938,
+      "slippage": 3.950479180972349
+    },
+    "BH100": {
+      "equity": 5986.161837905895,
+      "resultado_dia": -1.3764861450090393,
+      "resultado_dia_pct": -0.00022989183041721706,
+      "acumulado_pct": -0.40138381620941055,
+      "caida_actual": 0.40138381620941055,
+      "caida_maxima": 0.4910304077950184,
+      "exposicion": 1.0,
+      "posiciones": {},
+      "ordenes_hoy": [],
+      "ordenes_total": 0,
+      "salidas_total": 0,
+      "comisiones": 0.0,
+      "slippage": 0.0
+    }
+  },
+  "regimen": {
+    "BTC/EUR": {
+      "fuerza": "fuerte",
+      "tendencia": "bajista",
+      "volatilidad": "alta"
+    },
+    "ETH/EUR": {
+      "fuerza": "fuerte",
+      "tendencia": "bajista",
+      "volatilidad": "alta"
+    }
+  },
+  "motivo": {
+    "BTC/EUR": "0 de 3 sistemas en tendencia (20/10 no, 55/20 no, 100/50 no); volatilidad de 30 días 88 %, escala 0,46; exposición objetivo 0 %",
+    "ETH/EUR": "0 de 3 sistemas en tendencia (20/10 no, 55/20 no, 100/50 no); volatilidad de 30 días 75 %, escala 0,53; exposición objetivo 0 %"
+  },
+  "velas_perdidas": 0,
+  "avisos": [],
+  "parada": false,
+  "hash_dia": "dc9400c068d3410071065a33d1b5a73773a57ca5b2a6124f4ee02b68ea06c0d8",
+  "lineas_registro": 1361,
+  "aviso": "Dinero ficticio, no es asesoramiento financiero, resultados pasados no garantizan nada."
+}
